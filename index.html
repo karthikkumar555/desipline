@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0d12" />
+    <title>Discipline 30 — Personal Experiment</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">30</div>
+          <div>
+            <div class="brand-name">DISCIPLINE</div>
+            <div class="brand-subtitle">personal experiment</div>
+          </div>
+        </div>
+
+        <nav class="primary-nav" aria-label="Main navigation">
+          <div class="nav-label">Workspace</div>
+          <button class="nav-item active" data-view="overview"><span>◉</span> Overview</button>
+          <button class="nav-item" data-view="week"><span>▥</span> Weekly dashboard</button>
+          <button class="nav-item" data-view="timetable"><span>◷</span> Timetable</button>
+          <button class="nav-item" data-view="tracker"><span>✓</span> Task tracker</button>
+          <button class="nav-item" data-view="learning"><span>⌁</span> Learning tracker</button>
+          <button class="nav-item" data-view="habit"><span>◌</span> Habit tracker</button>
+          <div class="nav-label spaced">Review</div>
+          <button class="nav-item" data-view="reflections"><span>↗</span> Daily reflection</button>
+          <button class="nav-item" data-view="journal"><span>✎</span> Journal</button>
+          <button class="nav-item" data-view="review"><span>▣</span> Weekly review</button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="experiment-chip"><span class="live-dot"></span><span id="sidebarDayLabel">Day 1 of 30</span></div>
+          <div class="sidebar-note">Consistency &gt; perfection<br />Measure honestly &gt; excuse failure</div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="topbar-context">
+            <span class="eyebrow">30-day discipline experiment</span>
+            <span class="topbar-divider">/</span>
+            <span id="headerDateLabel">Today</span>
+          </div>
+          <div class="topbar-actions">
+            <label class="mini-control">Experiment start <input type="date" id="experimentStart" /></label>
+            <label class="mini-control">Viewing <input type="date" id="selectedDate" /></label>
+            <button class="icon-button" id="exportBtn" type="button" title="Export your data">↥</button>
+            <button class="icon-button danger-icon" id="resetBtn" type="button" title="Reset local data">↺</button>
+          </div>
+        </header>
+
+        <div id="appView" class="view-container"></div>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
